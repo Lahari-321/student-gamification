@@ -1,0 +1,13 @@
+export const GAMIFICATION_ACTIVITY_TYPES = [
+  "LOGIN",
+  "STREAK_LOGIN_3D",
+  "REVISION_COMPLETE",
+  "NEW_TOPIC_COMPLETE",
+  "ANSWER_CORRECT",
+  "ANSWER_WRONG",
+  "DID_FLASHCARDS",
+  "LOGIN_MISSED_7DAYS",
+] as const;
+
+export type GamificationActivityType = (typeof GAMIFICATION_ACTIVITY_TYPES)[number];
+
